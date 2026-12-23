@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@lsby/eslint-plugin':
-        specifier: ^0.2.1
-        version: 0.2.1(eslint@9.39.2(jiti@1.21.6))
+        specifier: ^0.2.2
+        version: 0.2.2(eslint@9.39.2(jiti@1.21.6))
       '@types/eslint':
         specifier: ^9.6.1
         version: 9.6.1
@@ -365,8 +365,8 @@ packages:
     resolution: {integrity: sha512-f5DRIOZf7wxogefH03RjMPMdBF7ADTWUMoOs9kaJo06EfwF+aFhMZMDZxHg/Xe12hptN9xoZjGso2fdjapBRIA==}
     engines: {node: '>=10'}
 
-  '@lsby/eslint-plugin@0.2.1':
-    resolution: {integrity: sha512-ctSC0hVlp3JT1aU8v6CymzCsbBJGciHi7VvJen6/kIDu9lLb43B5wJAtADirvqbLFztP5efIQgt93+VRYcaTQw==}
+  '@lsby/eslint-plugin@0.2.2':
+    resolution: {integrity: sha512-1SS12QfJxKzqsuGaPQS6ang/mPHeMp2s8vyK9x4PVYhM7vnNpEOf+brlQSfDbYh2BQPdhOCJb3Bl0/05IoIAqA==}
     peerDependencies:
       eslint: ^9.39.2
 
@@ -655,7 +655,7 @@ packages:
     resolution: {integrity: sha512-XnAIvQ8eM+kC6aULx6wuQiwVsnzsi9d3WxzV3FpWTGA19F621kwdbsAcFKXgKUHZWsy+mY6iL1sHTxWEFCytDA==}
 
   braces@3.0.3:
-    resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
+    resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==, tarball: https://registry.npmjs.org/braces/-/braces-3.0.3.tgz}
     engines: {node: '>=8'}
 
   bumpp@9.5.2:
@@ -1813,7 +1813,7 @@ snapshots:
       string-argv: 0.3.2
       type-detect: 4.1.0
 
-  '@lsby/eslint-plugin@0.2.1(eslint@9.39.2(jiti@1.21.6))':
+  '@lsby/eslint-plugin@0.2.2(eslint@9.39.2(jiti@1.21.6))':
     dependencies:
       eslint: 9.39.2(jiti@1.21.6)
 

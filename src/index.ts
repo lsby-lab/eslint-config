@@ -64,6 +64,8 @@ export var ts安全性: Linter.Config = {
     '@typescript-eslint/explicit-function-return-type': ['error', {}],
     // 必须为类的属性和方法显式写访问修饰符
     '@typescript-eslint/explicit-member-accessibility': ['error', { accessibility: 'explicit' }],
+    // 实现抽象基类的抽象成员时必须显式标注 override（noImplicitOverride 不检查 abstract 成员）
+    '@lsby/require-override-on-abstract': 'error',
 
     // ==================== 不依赖非布尔条件 ====================
     // 永远使用 === 而不是 ==, 在一些情况下能自动修复
